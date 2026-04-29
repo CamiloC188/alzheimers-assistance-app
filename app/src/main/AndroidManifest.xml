@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" /> <!-- Devices running Android 12L (API level 32) or lower -->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" /> <!-- Devices running Android 13 (API level 33) or higher -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <!--
+ To handle the reselection within the app on devices running Android 14
+         or higher if your app targets Android 14 (API level 34) or higher.
+    -->
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:enableOnBackInvokedCallback="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher_app_foreground"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MemBlu11"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+        <activity
+            android:name=".JuegoParejasImagenes"
+            android:exported="false" />
+        <activity
+            android:name=".MemoriaNumeros"
+            android:exported="false" />
+        <activity
+            android:name=".InicioJuegoCuidador1"
+            android:exported="false" />
+        <activity
+            android:name=".EncontrarImagenJuego"
+            android:exported="false" />
+        <activity
+            android:name=".MasActividades"
+            android:exported="false" />
+        <activity
+            android:name=".EditarInfPaciente"
+            android:exported="false" />
+        <activity
+            android:name=".EditarActividades"
+            android:exported="false" />
+        <activity
+            android:name=".HistoricoPaciente"
+            android:exported="false" />
+        <activity
+            android:name=".VerFoto"
+            android:exported="false" />
+        <activity
+            android:name=".EditarInfCuidador"
+            android:exported="false" />
+        <activity
+            android:name=".MostrarFotos"
+            android:exported="false" />
+        <activity
+            android:name=".PhotoAdapter"
+            android:exported="false" />
+        <activity
+            android:name=".CrearAlbum"
+            android:exported="false" />
+        <activity
+            android:name=".SubirFotos"
+            android:exported="false" />
+        <activity
+            android:name=".MostrarInfCuidador"
+            android:exported="false" />
+        <activity
+            android:name=".TodasActividades"
+            android:exported="false" />
+        <activity
+            android:name=".ActividadesCanceladas"
+            android:exported="false" />
+        <activity
+            android:name=".ActividadesCompletadas"
+            android:exported="false" />
+        <activity
+            android:name=".ActividadesIncompletas"
+            android:exported="false" />
+        <activity
+            android:name=".ActividadesPendientes"
+            android:exported="false" />
+        <activity
+            android:name=".informacion_usuario"
+            android:exported="false" />
+        <activity
+            android:name=".ProgramarActividad"
+            android:exported="false" />
+        <activity
+            android:name=".JuegoCuidador1"
+            android:exported="false" />
+        <activity
+            android:name=".Galeria"
+            android:exported="false" />
+        <activity
+            android:name=".MusicaCuidador"
+            android:exported="false" />
+        <activity
+            android:name=".PausasActivasCuidador"
+            android:exported="false" />
+        <activity
+            android:name=".MisPacientesCuidador"
+            android:exported="false" />
+        <activity
+            android:name=".MenuActividades"
+            android:exported="false" />
+        <activity
+            android:name=".JuegoParejas"
+            android:exported="false" />
+        <activity
+            android:name=".ListaJuegos"
+            android:exported="false" />
+        <activity
+            android:name=".ActividadPrincipalPaciente"
+            android:exported="false" />
+        <activity
+            android:name=".ActividadPrincipalCuidador"
+            android:exported="false" />
+        <activity
+            android:name=".Login"
+            android:exported="false" />
+        <activity
+            android:name=".SingUp"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <service android:name=".FCMService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+    </application>
+
+</manifest>

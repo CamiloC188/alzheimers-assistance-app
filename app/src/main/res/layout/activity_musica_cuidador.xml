@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/editTextApe"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MusicaCuidador">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/fondomusicacuidador"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.6">
+
+        <ImageView
+            android:id="@+id/playButton"
+            android:layout_width="107dp"
+            android:layout_height="79dp"
+            android:layout_marginStart="44dp"
+            android:layout_marginTop="420dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/logoplaymusicacuidador" />
+
+        <ImageView
+            android:id="@+id/pauseButton"
+            android:layout_width="98dp"
+            android:layout_height="79dp"
+            android:layout_marginTop="420dp"
+            app:layout_constraintEnd_toStartOf="@+id/stopButton"
+            app:layout_constraintStart_toEndOf="@+id/playButton"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/logostopmusicacuidador" />
+
+        <ImageView
+            android:id="@+id/stopButton"
+            android:layout_width="119dp"
+            android:layout_height="82dp"
+            android:layout_marginTop="420dp"
+            android:layout_marginEnd="44dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/logodetenermusicacuidador" />
+
+        <TextView
+            android:id="@+id/textView24"
+            android:layout_width="378dp"
+            android:layout_height="280dp"
+            android:layout_marginBottom="28dp"
+            android:fontFamily="sans-serif-black"
+            android:text="Tómate un momento para respirar profundamente y relajarte. Sé que cuidar de alguien con Alzheimer puede ser agotador, pero tu esfuerzo es invaluable. En medio de todo, recuerda que también mereces cuidarte.  Cierra los ojos, imagina un lugar tranquilo y deja que la paz te llene. Cuida de ti para poder seguir brindando lo mejor. Tu labor es un acto de amor inmenso, y cada pequeño paso que das es importante."
+            android:textAlignment="center"
+            android:textColorLink="@color/black"
+            android:textSize="20sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.492"
+            app:layout_constraintStart_toStartOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

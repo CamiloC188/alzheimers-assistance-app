@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fefdfb">
+
+
+    <!-- Reemplaza "tu_gif" con el nombre de tu GIF en drawable -->
+
+    <ImageView
+        android:id="@+id/winGif"
+        android:layout_width="386dp"
+        android:layout_height="409dp"
+        android:layout_marginBottom="164dp"
+        android:src="@drawable/ganarcuidador"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/winMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="164dp"
+        android:fontFamily="sans-serif-black"
+        android:gravity="center"
+        android:text="¡Has ganado!"
+        android:textColor="#4A4A4A"
+        android:textSize="50sp"
+        app:layout_constraintBottom_toTopOf="@+id/winGif"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.503"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

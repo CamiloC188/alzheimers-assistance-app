@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbarSize="20dp"
+    tools:context=".EditarInfCuidador">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/fondoeditinfcui"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="10dp"
+            android:fillViewport="true"
+            app:layout_constraintBottom_toTopOf="@+id/buttonActualizarDatCui"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewActDat">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/textViewApelllidos"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="44dp"
+                        android:fontFamily="sans-serif-black"
+                        android:text="Primer apellido: "
+                        android:textColor="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/textViewNom2" />
+
+                    <TextView
+                        android:id="@+id/textViewFechaNaci"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="44dp"
+                        android:fontFamily="sans-serif-black"
+                        android:text="Fecha de nacimiento:"
+                        android:textColor="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/textView38" />
+
+                    <TextView
+                        android:id="@+id/textViewGenCui"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="44dp"
+                        android:fontFamily="sans-serif-black"
+                        android:text="Sexo:"
+                        android:textColor="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/textViewFechaNaci" />
+
+                    <TextView
+                        android:id="@+id/textViewTelefonoCui"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="44dp"
+                        android:fontFamily="sans-serif-black"
+                        android:text="Correo:"
+                        android:textColor="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/textViewGenCui" />
+
+                    <TextView
+                        android:id="@+id/textViewTelfonoCui"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="44dp"
+                        android:fontFamily="sans-serif-black"
+                        android:text="Telefono:"
+                        android:textColor="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/textViewTelefonoCui" />
+
+                    <TextView
+                        android:id="@+id/textView54"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="44dp"
+                        android:fontFamily="sans-serif-black"
+                        android:text="Relación con el paciente:"
+                        android:textColor="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/textViewTelfonoCui" />
+
+                    <TextView
+                        android:id="@+id/textViewAñosExp"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="44dp"
+                        android:fontFamily="sans-serif-black"
+                        android:text="Años de experencia como cuidador:"
+                        android:textColor="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/textView54" />
+
+                    <TextView
+                        android:id="@+id/textView38"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="44dp"
+                        android:fontFamily="sans-serif-black"
+                        android:shadowColor="#FFFFFF"
+                        android:text="Segundo apellido:"
+                        android:textColor="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/textViewApelllidos" />
+
+                    <TextView
+                        android:id="@+id/textViewNom2"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="44dp"
+                        android:fontFamily="sans-serif-black"
+                        android:text="Segundo nombre:"
+                        android:textColor="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/textViewNom" />
+
+                    <TextView
+                        android:id="@+id/textViewNom"
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="44dp"
+                        android:fontFamily="sans-serif-black"
+                        android:text="Primer nombre:"
+                        android:textColor="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <EditText
+                        android:id="@+id/editTextNom1"
+                        android:layout_width="0dp"
+                        android:layout_height="55dp"
+                        android:layout_marginEnd="20dp"
+                        android:ems="10"
+                        android:inputType="text"
+                        android:textColor="#000000"
+                        android:textColorHighlight="#000000"
+                        android:textColorHint="#000000"
+                        android:textColorLink="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintBottom_toBottomOf="@+id/textViewNom"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/textViewNom"
+                        app:layout_constraintTop_toTopOf="@+id/textViewNom" />
+
+                    <EditText
+                        android:id="@+id/editTextNom2"
+                        android:layout_width="0dp"
+                        android:layout_height="55dp"
+                        android:layout_marginEnd="20dp"
+                        android:ems="10"
+                        android:fontFamily="sans-serif"
+                        android:inputType="text"
+                        android:textColor="#000000"
+                        android:textColorHighlight="#000000"
+                        android:textColorHint="#000000"
+                        android:textColorLink="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintBottom_toBottomOf="@+id/textViewNom2"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/textViewNom2"
+                        app:layout_constraintTop_toTopOf="@+id/textViewNom2" />
+
+                    <EditText
+                        android:id="@+id/editTextApe1"
+                        android:layout_width="0dp"
+                        android:layout_height="55dp"
+                        android:layout_marginEnd="20dp"
+                        android:ems="10"
+                        android:inputType="text"
+                        android:textColor="#000000"
+                        android:textColorHighlight="#000000"
+                        android:textColorHint="#000000"
+                        android:textColorLink="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintBottom_toBottomOf="@+id/textViewApelllidos"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/textViewApelllidos"
+                        app:layout_constraintTop_toTopOf="@+id/textViewApelllidos" />
+
+                    <EditText
+                        android:id="@+id/editTextApe2"
+                        android:layout_width="0dp"
+                        android:layout_height="55dp"
+                        android:layout_marginEnd="20dp"
+                        android:ems="10"
+                        android:inputType="text"
+                        android:textColor="#000000"
+                        android:textColorHighlight="#000000"
+                        android:textColorHint="#000000"
+                        android:textColorLink="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintBottom_toBottomOf="@+id/textView38"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/textView38"
+                        app:layout_constraintTop_toTopOf="@+id/textView38" />
+
+                    <EditText
+                        android:id="@+id/editTextDateFecNacCui"
+                        android:layout_width="0dp"
+                        android:layout_height="55dp"
+                        android:layout_marginEnd="20dp"
+                        android:ems="10"
+                        android:inputType="date"
+                        android:shadowColor="#FFFFFF"
+                        android:textColor="#000000"
+                        android:textColorHighlight="#000000"
+                        android:textColorHint="#000000"
+                        android:textColorLink="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintBottom_toBottomOf="@+id/textViewFechaNaci"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/textViewFechaNaci"
+                        app:layout_constraintTop_toTopOf="@+id/textViewFechaNaci" />
+
+                    <Spinner
+                        android:id="@+id/spinnerGeneroCuidador"
+                        android:layout_width="0dp"
+                        android:layout_height="55dp"
+                        android:layout_marginEnd="20dp"
+                        android:entries="@array/genero_opciones"
+                        app:layout_constraintBottom_toBottomOf="@+id/textViewGenCui"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/textViewGenCui"
+                        app:layout_constraintTop_toTopOf="@+id/textViewGenCui" />
+
+                    <EditText
+                        android:id="@+id/editTextEmailCui"
+                        android:layout_width="0dp"
+                        android:layout_height="55dp"
+                        android:layout_marginEnd="20dp"
+                        android:ems="10"
+                        android:inputType="textEmailAddress"
+                        android:textColor="#000000"
+                        android:textColorHighlight="#000000"
+                        android:textColorHint="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintBottom_toBottomOf="@+id/textViewTelefonoCui"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/textViewTelefonoCui"
+                        app:layout_constraintTop_toTopOf="@+id/textViewTelefonoCui"
+                        android:textColorLink="#000000" />
+
+                    <EditText
+                        android:id="@+id/editTextNumberTelCui"
+                        android:layout_width="0dp"
+                        android:layout_height="55dp"
+                        android:layout_marginEnd="20dp"
+                        android:ems="10"
+                        android:inputType="number"
+                        android:textColor="#000000"
+                        android:textColorHighlight="#000000"
+                        android:textColorHint="#000000"
+                        android:textColorLink="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintBottom_toBottomOf="@+id/textViewTelfonoCui"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/textViewTelfonoCui"
+                        app:layout_constraintTop_toTopOf="@+id/textViewTelfonoCui" />
+
+                    <Spinner
+                        android:id="@+id/spinnerRelPacCui"
+                        android:layout_width="0dp"
+                        android:layout_height="55dp"
+                        android:layout_marginEnd="20dp"
+                        android:entries="@array/relaciones_array"
+                        android:textAlignment="center"
+                        app:layout_constraintBottom_toBottomOf="@+id/textView54"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/textView54"
+                        app:layout_constraintTop_toTopOf="@+id/textView54" />
+
+                    <EditText
+                        android:id="@+id/editTextNumberAñoSExpCui"
+                        android:layout_width="0dp"
+                        android:layout_height="55dp"
+                        android:layout_marginEnd="20dp"
+                        android:ems="10"
+                        android:fontFamily="sans-serif"
+                        android:inputType="number"
+                        android:textColor="#000000"
+                        android:textColorHighlight="#000000"
+                        android:textColorHint="#000000"
+                        android:textColorLink="#000000"
+                        android:textSize="15sp"
+                        app:layout_constraintBottom_toBottomOf="@+id/textViewAñosExp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/textViewAñosExp"
+                        app:layout_constraintTop_toTopOf="@+id/textViewAñosExp" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </LinearLayout>
+        </ScrollView>
+
+        <TextView
+            android:id="@+id/textViewActDat"
+            android:layout_width="320dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="16dp"
+            android:fontFamily="sans-serif-black"
+            android:text="Actualizar mis datos"
+            android:textColor="#4A4A4A"
+            android:textSize="22dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/imageViewRegresar" />
+
+        <Button
+            android:id="@+id/buttonActualizarDatCui"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#A8DADC"
+            android:fontFamily="sans-serif-black"
+            android:text="Actualizar"
+            android:textColor="#000000"
+            android:textColorHighlight="#000000"
+            android:textColorHint="#000000"
+            android:textColorLink="#000000"
+            android:textSize="15sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.501"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <ImageView
+            android:id="@+id/imageViewRegresar"
+            android:layout_width="59dp"
+            android:layout_height="49dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/arrow" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

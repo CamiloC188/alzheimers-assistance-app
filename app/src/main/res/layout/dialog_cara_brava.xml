@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/layout/dialog_motivational.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="#424242"
+    android:backgroundTint="#A8DADC"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Botón de cerrar en forma de X -->
+    <ImageView
+        android:id="@+id/closeButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:contentDescription="Cerrar diálogo"
+        app:srcCompat="@android:drawable/ic_menu_close_clear_cancel" />
+
+    <!-- Mensaje de motivación -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-medium"
+        android:justificationMode="inter_word"
+        android:paddingTop="10dp"
+        android:text="Tu respuesta ha sido guardada con éxito. Tu cuidador se estará comunicando contigo muy pronto. Mientras tanto, te invitamos a tomar un momento para relajarte: puedes probar algunos de nuestros juegos o realizar una actividad que te brinde tranquilidad. ¡Estamos aquí para ti!"
+        android:textColor="@color/black"
+        android:textSize="18sp" />
+
+</LinearLayout>

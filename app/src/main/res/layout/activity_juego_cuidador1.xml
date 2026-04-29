@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    tools:context=".JuegoCuidador1">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/fondoeditinfcui">
+
+        <Button
+            android:id="@+id/bottonRevolver"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="52dp"
+            android:layout_marginBottom="76dp"
+            android:backgroundTint="#A8DADC"
+            android:fontFamily="sans-serif-black"
+            android:text="Mezclar"
+            android:textColor="#000000"
+            android:textColorHighlight="#000000"
+            android:textColorHint="#000000"
+            android:textColorLink="#000000"
+            android:textSize="15sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <Button
+            android:id="@+id/buttonDetenerTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="40dp"
+            android:layout_marginBottom="76dp"
+            android:backgroundTint="#A8DADC"
+            android:fontFamily="sans-serif-black"
+            android:text="Detener tiempo"
+            android:textColor="#000000"
+            android:textColorHighlight="#000000"
+            android:textColorHint="#000000"
+            android:textColorLink="#000000"
+            android:textSize="15sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/textViewTime"
+            android:layout_width="191dp"
+            android:layout_height="36dp"
+            android:layout_marginTop="76dp"
+            android:layout_marginEnd="40dp"
+            android:fontFamily="sans-serif-black"
+            android:text="Tiempo: 00:00:00"
+            android:textAlignment="center"
+            android:textColor="#4A4A4A"
+            android:textSize="20sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/text_view_steps"
+            android:layout_width="115dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center"
+            android:layout_marginStart="48dp"
+            android:layout_marginTop="80dp"
+            android:layout_weight="1"
+            android:fontFamily="sans-serif-black"
+            android:text="Intentos: 0"
+            android:textAlignment="center"
+            android:textColor="#4A4A4A"
+            android:textSize="20sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/textView26"
+            android:layout_width="305dp"
+            android:layout_height="77dp"
+            android:layout_marginTop="48dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="Para jugar, ordena la secuencia de números. Haz clic en el número que quieras mover y ¡diviértete! "
+            android:textAlignment="center"
+            android:textColor="#000000"
+            android:textSize="20sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/text_view_steps" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <RelativeLayout
+        android:id="@+id/grupoBotones"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center">
+
+        <Button
+            android:id="@+id/button1"
+            style="@style/ButtonStyleGame"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:backgroundTint="@color/black"
+            android:textColor="#000000"
+            android:textColorHighlight="#FFFFFF"
+            android:textColorHint="#FFFFFF"
+            android:textColorLink="#FFFFFF"
+
+            android:fontFamily="sans-serif-black"
+            android:tag="00"
+            android:text="1"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/button2"
+            style="@style/ButtonStyleGame"
+            android:layout_alignParentTop="true"
+            android:layout_toEndOf="@+id/button1"
+            android:backgroundTint="#000000"
+            android:fontFamily="sans-serif-black"
+            android:tag="01"
+            android:text="2"
+            android:textColorLink="#000000"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/button3"
+            style="@style/ButtonStyleGame"
+            android:layout_alignParentTop="true"
+            android:layout_toEndOf="@+id/button2"
+            android:backgroundTint="#000000"
+            android:fontFamily="sans-serif-black"
+            android:tag="02"
+            android:text="3"
+            android:textColorLink="#000000"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/button4"
+            style="@style/ButtonStyleGame"
+            android:layout_alignParentTop="true"
+            android:layout_toEndOf="@+id/button3"
+            android:backgroundTint="#000000"
+            android:fontFamily="sans-serif-black"
+            android:tag="03"
+            android:text="4"
+            android:textColorLink="#000000"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/button5"
+            style="@style/ButtonStyleGame"
+            android:layout_below="@+id/button1"
+            android:layout_alignParentStart="true"
+            android:backgroundTint="#000000"
+            android:fontFamily="sans-serif-black"
+            android:tag="10"
+            android:text="5"
+            android:textColorLink="#000000"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/button6"
+            style="@style/ButtonStyleGame"
+
+            android:layout_below="@+id/button2"
+            android:layout_toEndOf="@+id/button1"
+            android:backgroundTint="#000000"
+            android:fontFamily="sans-serif-black"
+            android:tag="11"
+            android:text="6"
+            android:textColorLink="#000000"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/button7"
+            style="@style/ButtonStyleGame"
+
+            android:layout_below="@+id/button3"
+            android:layout_toEndOf="@+id/button2"
+            android:backgroundTint="#000000"
+            android:fontFamily="sans-serif-black"
+            android:tag="12"
+            android:text="7"
+            android:textColorLink="#000000"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/button8"
+            style="@style/ButtonStyleGame"
+            android:layout_below="@+id/button4"
+            android:layout_toEndOf="@+id/button3"
+            android:backgroundTint="#000000"
+            android:fontFamily="sans-serif-black"
+            android:tag="13"
+            android:text="8"
+            android:textColorLink="#000000"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/button9"
+            style="@style/ButtonStyleGame"
+            android:layout_below="@+id/button5"
+            android:layout_alignParentStart="true"
+            android:backgroundTint="#000000"
+            android:fontFamily="sans-serif-black"
+            android:tag="20"
+            android:text="9"
+            android:textColorLink="#000000"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/button10"
+            style="@style/ButtonStyleGame"
+            android:layout_below="@+id/button5"
+            android:layout_toEndOf="@+id/button1"
+            android:backgroundTint="#000000"
+            android:fontFamily="sans-serif-black"
+            android:tag="21"
+            android:text="10"
+            android:textColorLink="#000000"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/button11"
+            style="@style/ButtonStyleGame"
+            android:layout_below="@+id/button5"
+            android:layout_toEndOf="@+id/button2"
+            android:backgroundTint="#000000"
+            android:fontFamily="sans-serif-black"
+            android:tag="22"
+            android:text="11"
+            android:textColorLink="#000000"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/button12"
+            style="@style/ButtonStyleGame"
+            android:layout_below="@+id/button5"
+            android:layout_toEndOf="@+id/button3"
+            android:backgroundTint="#000000"
+            android:fontFamily="sans-serif-black"
+            android:tag="23"
+            android:text="12"
+            android:textColorLink="#000000"
+            android:textSize="20sp" />
+
+
+        <Button
+            android:id="@+id/button13"
+            style="@style/ButtonStyleGame"
+            android:layout_below="@+id/button9"
+            android:layout_alignParentStart="true"
+            android:backgroundTint="#000000"
+            android:fontFamily="sans-serif-black"
+            android:tag="30"
+            android:text="13"
+            android:textColorLink="#000000"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/button14"
+            style="@style/ButtonStyleGame"
+            android:layout_below="@+id/button9"
+            android:layout_toEndOf="@+id/button1"
+            android:backgroundTint="#000000"
+            android:fontFamily="sans-serif-black"
+            android:tag="31"
+            android:text="14"
+            android:textColorLink="#000000"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/button15"
+            style="@style/ButtonStyleGame"
+            android:layout_below="@+id/button9"
+            android:layout_toEndOf="@+id/button2"
+            android:backgroundTint="#000000"
+            android:fontFamily="sans-serif-black"
+            android:tag="32"
+            android:text="15"
+            android:textColorLink="#000000"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/button16"
+            style="@style/ButtonStyleGame"
+            android:layout_below="@+id/button9"
+            android:layout_toEndOf="@+id/button3"
+            android:background="@color/freeButton"
+            android:fontFamily="sans-serif-black"
+            android:tag="33"
+            android:text=""
+            android:textColorLink="#000000"
+            android:textSize="20sp" />
+
+
+    </RelativeLayout>
+
+</FrameLayout>

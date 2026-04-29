@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">MemBlu11</string>
+    <string-array name="tipo_usuario_array">
+        <item>Cuidador</item>
+        <item>Paciente</item>
+    </string-array>
+
+
+    <string-array name="relaciones_array">
+        <item>Hijo/Hija</item>
+        <item>Hermano/Hermana</item>
+        <item>Sobrino/Sobrina</item>
+        <item>Esposo/Esposa</item>
+        <item>Enfermero/Enfermera</item>
+        <item>Primo/Prima</item>
+        <item>Amigo/Amiga</item>
+        <item>Otro</item>
+    </string-array>
+
+    <string-array name="genero_opciones">
+        <item>Femenino</item>
+        <item>Masculino</item>
+        <item>Otro</item>
+    </string-array>
+
+</resources>
