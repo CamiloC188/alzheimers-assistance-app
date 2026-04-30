@@ -4,6 +4,16 @@ Mobile application developed to support people in early stages of Alzheimer's di
 
 ---
 
+## Overview
+
+This project is an Android mobile application developed to help people diagnosed with early-stage Alzheimer’s. It provides tools for memory stimulation, daily activity tracking, and caregiver-patient interaction.
+
+The application is divided into two main modules:
+- Patient module
+- Caregiver module
+
+---
+
 ## Description
 
 This application provides a dual-module system (patient and caregiver) designed to enhance communication, organization, and cognitive support for individuals with Alzheimer's.
@@ -18,6 +28,7 @@ The app focuses on improving daily life through reminders, activity tracking, me
 - Java
 - MySQL (remote database - previously hosted)
 - XML (Android UI)
+- REST APIs
 
 ---
 
@@ -114,6 +125,28 @@ Note: Database scripts are not included, so manual configuration may be required
 
 ---
 
+## Setup
+
+> Note: The original backend hosted online is no longer active.
+
+To run this project locally:
+
+1. Clone the repository  
+2. Open the project in Android Studio  
+3. Set up a local server using XAMPP (Apache + MySQL)  
+4. Create and configure the database manually  
+5. Update API endpoints and database connections  
+6. Run the application on an emulator or physical device  
+
+---
+
+## Limitations
+
+- The original online backend is no longer available  
+- Requires manual local backend configuration to fully function  
+
+---
+
 ## Notes
 
 This project focuses on functionality, user experience, and application logic.  
@@ -132,6 +165,6 @@ Future versions will include a fully deployable backend and database setup.
 
 ## Author
 
-- Camilo Canasteros
-Systems Engineer | Aspiring Software Developer
+- Camilo Canasteros  
+Systems Engineer | Aspiring Software Developer  
 - Heidy Montero
