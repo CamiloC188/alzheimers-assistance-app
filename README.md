@@ -1,6 +1,6 @@
 # Alzheimer's Assistance App
 
-Mobile application developed to support people in early stages of Alzheimer's disease and assist their caregivers in managing daily activities and improving memory retention.
+Mobile application developed to support people in early stages of Alzheimer's disease and assist their caregivers in managing daily activities and improving memory retention. Helping improve the quality of life of people living with Alzheimer’s and supporting those who care for them.
 
 ---
 
@@ -29,6 +29,14 @@ The app focuses on improving daily life through reminders, activity tracking, me
 - MySQL (remote database - previously hosted)
 - XML (Android UI)
 - REST APIs
+
+---
+
+## Architecture
+
+- MVC-based Android structure
+- REST API communication
+- Local data handling and synchronization
 
 ---
 
@@ -160,6 +168,12 @@ Future versions will include a fully deployable backend and database setup.
 - Push notifications enhancement
 - Improved UI/UX design
 - Performance optimization
+
+---
+
+## Project Status
+
+This project was developed as an academic thesis and is not currently deployed in production.
 
 ---
 
